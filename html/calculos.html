@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="icon" type="image/x-icon" href="../img/Formas geométricas coloridas em 3D.png">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Limelight&family=Shrikhand&display=swap');
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Cálculos</title>
+    <link rel="stylesheet" href="../css/principal.css">
+    <script defer src="../js/calculos.js"></script>
+</head>
+
+<body onload="carregaFunctions()">
+    <header class="header">
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link">Página Principal</a>
+            <a href="calculos.html" class="pag-atual">Cálculos</a>
+            <a href="desenvolvedores.html" class="nav-link">Desenvolvedores</a>
+             <a href="html/questoes.html" class="nav-link">Questões</a>
+        </div>
+
+        <div class="logo">
+            <img src="../img/Formas geométricas coloridas em 3D.png" alt="logo">
+        </div>
+    </header>
+
+    <h1 class="title">Cálculos de cubos e <br> paralelepípedos reto retângulos</h1>
+
+    <h2 class="intro">
+        Preencha as caixas abaixo com os valores que deseja
+        para começar os cálculos. (obs: os números precisam
+        ser maiores que zero!)
+    </h2>
+
+    <main>
+        <section class="card">
+            <h2>Para o paralelepípedo: </h2>
+
+            <h3>Arestas da base: </h3>
+            <input type="number" placeholder="Ex: 20 cm" id="arestaParBase1">
+            <input type="number" placeholder="Ex: 30 cm" id="arestaParBase2">
+
+            <h3>Altura: </h3>
+            <input type="number" placeholder="Ex: 10 m" id="alturaPar">
+
+            <div class="campo">
+                <h3>Medida em:</h3>
+                <p>Centímetros (cm):</p>
+                <label>
+                    <input class="checkbox" type="checkbox" id="medidaCentPar" onclick="verificarCheckboxPar()">
+                </label>
+                <p>ou</p>
+                <p>Metros (m):</p>
+                <label>
+                    <input type="checkbox" class="checkbox" id="medidaMetPar" onclick="verificarCheckboxPar()">
+                </label>
+            </div>
+
+            <button type="button" onclick="calcularPar()">Calcular</button>
+            <p class="valores" id="verificaValores"></p>
+
+            <h2>Respostas: </h2>
+
+            <h4>Área da Base: <p class="valores" id="areaParBase"></p>
+            </h4>
+
+            <h4>Área Lateral: <p class="valores" id="areaParLat"></p>
+            </h4>
+
+            <h4>Área Total: <p class="valores" id="areaParTot"></p>
+            </h4>
+
+            <h4>Volume: <p class="valores" id="volPar"></p>
+            </h4>
+
+        </section>
+
+        <section class="card">
+            <h2>Para o cubo: </h2>
+
+            <h3>Aresta: </h3>
+            <input type="number" placeholder="Ex: 5 m" id="arestaCubo">
+
+            <div class="campo">
+                <h3>Medida em:</h3>
+                <p>Centímetros (cm):</p>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="medidaCentCubo" onclick="verificarCheckboxCubo()">
+                </label>
+                <p>ou</p>
+                <p>Metros (m):</p>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="medidaMetCubo" onclick="verificarCheckboxCubo()">
+                </label>
+            </div>
+            <button type="button" onclick="calcularCubo()">Calcular</button>
+            <p class="valores" id="verificaValoresCubo"></p>
+
+            <h2>Respostas: </h2>
+
+            <h4>Área da Base: <p class="valores" id="areaCubBase"></p>
+            </h4>
+
+            <h4>Área Lateral: <p class="valores" id="areaCubLat"></p>
+            </h4>
+
+            <h4>Área Total: <p class="valores" id="areaCubTot"></p>
+            </h4>
+
+            <h4>Diagonal da Base: <p class="valores" id="diagonalCubBase"></p>
+            </h4>
+
+            <h4>Diagonal do Cubo: <p class="valores" id="diagonalCubo"></p>
+            </h4>
+
+            <h4>Volume: <p class="valores" id="volCub"></p>
+            </h4>
+        </section>
+    </main>
+</body>
+
+</html>

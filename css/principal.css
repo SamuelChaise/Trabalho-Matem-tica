@@ -1,0 +1,361 @@
+/* =========================================
+   GERAL
+========================================= */
+body {
+    margin: 0;
+    font-family: 'Slabo 27px';
+    padding-top: 120px;
+    font-size: 22px;
+
+    background-color: #FAFAFF;
+    color: #1F2937;
+}
+
+/* links gerais */
+a {
+    color: #6D28D9;
+    transition: 0.3s;
+    vertical-align: middle;
+}
+
+a:hover {
+    color: #5B21B6;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.header {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    height: 120px;
+
+    padding: 0 40px;
+    box-sizing: border-box;
+
+    background: #FFFFFF;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    border-bottom: 3px solid;
+    border-image-source: linear-gradient(90deg,
+            transparent,
+            #7C3AED,
+            transparent);
+    border-image-slice: 1;
+
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.header.oculto {
+    transform: translateY(-100%);
+    opacity: 0;
+}
+
+/* LOGO */
+
+.logo {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 1001;
+}
+
+.logo img {
+    display: block;
+
+    height: 90px;
+    width: auto;
+}
+
+/* LINKS */
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    position: relative;
+    text-decoration: none;
+
+    font-size: 22px;
+    font-weight: 600;
+
+    color: #6D28D9;
+    padding: 6px;
+}
+
+.nav-link::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 3px;
+
+    background: #7C3AED;
+
+    transition: 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* PAG ATUAL */
+
+.pag-atual {
+    position: relative;
+    text-decoration: none;
+
+    font-size: 22px;
+    font-weight: 600;
+
+    color: #6D28D9;
+
+    background-color: #E5DDFD;
+    padding: 6px;
+    border-radius: 10px;
+}
+
+.pag-atual::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 3px;
+
+    background: #7C3AED;
+
+    transition: 0.3s;
+}
+
+.pag-atual:hover::after {
+    width: 100%;
+}
+
+/* =========================================
+   TITULO
+========================================= */
+
+.title {
+    font-size: 42px;
+    font-family: "Limelight", sans-serif;
+    font-weight: 400;
+    color: #7C3AED;
+
+    margin: 40px auto;
+    text-align: center;
+}
+
+.title::after {
+    content: "";
+    display: block;
+
+    width: 500px;
+    height: 5px;
+
+    margin: 15px auto;
+
+    border-radius: 20px;
+
+    background: #A78BFA;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.intro {
+    max-width: 750px;
+
+    margin: 30px auto;
+    padding: 25px;
+
+    background: #E5DDFD;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(124, 58, 237, 0.12);
+
+    text-align: center;
+
+    color: #1F2937;
+}
+
+/* =========================================
+   MAIN
+========================================= */
+
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* =========================================
+   CARDS
+========================================= */
+
+.card {
+    background: #E5DDFD;
+
+    margin-bottom: 30px;
+    padding: 28px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 6px 15px rgba(124, 58, 237, 0.10);
+
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 20px rgba(124, 58, 237, 0.18);
+}
+
+.card h2 {
+    font-family: "Limelight", sans-serif;
+    color: #7C3AED;
+    font-size: 30px;
+}
+
+.card ul {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   PÁG. DE CÁLCULOS
+========================================= */
+
+/* INPUT */
+
+input {
+    width: 280px;
+    padding: 12px 16px;
+
+    border: 2px solid #C4B5FD;
+    border-radius: 10px;
+
+    background-color: #FFFFFF;
+    color: #1F2937;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #8B7CBF;
+}
+
+input:hover {
+    border-color: #A78BFA;
+}
+
+input:focus {
+    border-color: #7C3AED;
+
+    box-shadow: 0 0 10px rgba(124, 58, 237, 0.25);
+}
+
+/* CHECKBOX */
+
+.campo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+input[type="checkbox"] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    width: 18px;
+    height: 18px;
+}
+
+/* BUTTON */
+
+button {
+    background: #7C3AED;
+    color: white;
+
+    border: none;
+
+    padding: 12px 24px;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #6D28D9;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
+}
+
+button:active {
+    background: #5B21B6;
+
+    transform: translateY(0);
+
+    box-shadow: none;
+}
+
+
+/* =========================================
+   DEIXAR OS VALORES DO LADO
+========================================= */
+
+.valores {
+    display: contents;
+}
+
+/* =========================================
+   IMAGENS DA PAG. INICIAL
+========================================= */
+
+#imgPagIni {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border-radius: 20px;
+}
